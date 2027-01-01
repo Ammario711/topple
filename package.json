@@ -1,0 +1,12 @@
+{
+  "name": "topple",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Lay a domino rally with your thumb, flick the first one, and watch the chain fall. Zero dependencies, built for iPhone first.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8080"
+  },
+  "license": "MIT"
+}
